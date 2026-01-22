@@ -1,0 +1,13 @@
+{
+  "name": "front-running-project",
+  "version": "1.0.0",
+  "description": "Demo project for front-running attacks (vulnerable and secure contracts)",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^3.1.5"
+  }
+}
